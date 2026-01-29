@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.2)),url(./assets/island.jpg);
+    background-size: cover;
+    font-family: sans-serif;
+}
+nav{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+nav > .logo{
+    color: white;
+    font-size: 2em;
+    letter-spacing: 2px;
+}
+nav > .menu > a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    position: relative;
+}
+nav > .menu > a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%; 
+    transition: 0.4s linear;
+    border-bottom: 2px solid rgb(180, 43, 43);
+}
+nav > .menu > a:hover::before{
+    width: 100%;
+}
+nav > .regBtn > a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: rgb(175, 36, 36);
+    border-radius: 10px;
+}
+nav > .regBtn > a:hover{
+    background-color: transparent;
+    border: 2px solid rgb(175, 36, 36);
+    transition: 0.8s;
+}
+.b-txt{
+    margin: 12%;
+    margin-left: 13%;
+    text-align: center;
+    align-items: center;
+    color: white;
+}
+.b-txt > span{
+    font-size: larger;
+    letter-spacing: 2px;
+}
+.b-txt > h1{
+    font-size: 360%;
+}
+.b-txt > a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 30px;
+    font-size: 20px;
+    background-color: rgb(175, 36, 36);
+    border-radius: 10px;
+}
+.b-txt > a:hover{
+    background-color: transparent;
+    border: 2px solid rgb(175, 36, 36);
+    transition: 0.8s;
+}
+footer {
+    background: transparent;
+    color: white;
+    text-align: center;
+    padding-top: 4%;
+    font-size: 20px;
+}
